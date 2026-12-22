@@ -1,6 +1,7 @@
 
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { useCart } from '../context/CartContext';
 import {
   ArrowLeft,
   ArrowUpRight,
@@ -39,6 +40,7 @@ export default function ProductDetail() {
   const [color, setColor] = useState('Gold');
   const [quantity, setQuantity] = useState(1);
   const [added, setAdded] = useState(false);
+  const { addToCart } = useCart();
 
   return (
     <main className="detail-page">
@@ -191,11 +193,28 @@ export default function ProductDetail() {
 
           <button
             className="detail-quote-btn"
-            onClick={() => setAdded(true)}
+            onClick={() => {
+            addToCart({
+                id: 'pharma-pavilion',
+                name: design.name,
+                image: design.image,
+                category: design.category,
+                size,
+                finish,
+                color,
+                quantity,
+            });
+
+            setAdded(true);
+            }}
           >
             {added ? 'Design selected' : 'Add to Quote'}
             {added ? <Check size={19} /> : <ArrowUpRight size={19} />}
           </button>
+
+        <Link to="/quote" className="view-quote-link">
+            View Quote Cart <ArrowUpRight size={16} />
+        </Link>
 
           {added && (
             <p className="detail-success">
