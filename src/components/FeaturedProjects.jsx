@@ -101,7 +101,7 @@ export default function FeaturedProjects() {
                 </span>
 
                 <a
-                  href="#product"
+                  href="/design/pharma-pavilion"
                   className="project-open"
                   aria-label={`Explore ${project.name}`}
                 >
@@ -121,7 +121,7 @@ export default function FeaturedProjects() {
                 </div>
 
                 <a
-                  href="#product"
+                  href="/design/pharma-pavilion"
                   className="project-arrow"
                   aria-label={`View ${project.name}`}
                 >
