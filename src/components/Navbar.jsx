@@ -1,8 +1,16 @@
 import {useState} from 'react';
 import { Menu, X, ArrowUpRight } from 'lucide-react';
+import { useCart } from '../context/CartContext';
+import { ShoppingBag } from 'lucide-react';
 
 export default function Navbar(){
     const [menuOpen, setMenuOpen]=useState(false);
+    const { cartItems } = useCart();
+
+    const cartCount = cartItems.reduce(
+    (total, item) => total + item.quantity,
+    0
+  );
 
     const links = [
     { name: 'Home', href: '#home' },
@@ -40,6 +48,11 @@ export default function Navbar(){
         >
           Let's Talk <ArrowUpRight size={16} />
         </a>
+        <a href="/quote" className="nav-cart">
+        <ShoppingBag size={19} />
+        <span>Quote Cart</span>
+        <span className="cart-count">{cartCount}</span>
+      </a>
       </div>
 
       <button

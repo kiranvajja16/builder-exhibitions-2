@@ -2261,3 +2261,25 @@ a {
     grid-column: auto;
   }
 }
+
+.nav-cart {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.cart-count {
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #b58a45;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+}
