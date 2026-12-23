@@ -2283,3 +2283,185 @@ a {
   font-size: 11px;
   font-weight: 600;
 }
+
+
+/* =================================
+   QUOTE CART - PREMIUM DARK THEME
+================================= */
+
+.quote-page {
+  min-height: 100vh;
+  background: #f3f1ec;
+  color: #191919;
+}
+
+.quote-header {
+  background: #151515;
+  color: #fff;
+  padding: 22px 7%;
+  border-bottom: 1px solid #333;
+}
+
+.quote-header .detail-back {
+  color: #fff;
+}
+
+.quote-container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 65px 24px;
+}
+
+.quote-container h1,
+.quote-container h2,
+.quote-container h3,
+.quote-container h4 {
+  color: #191919 !important;
+}
+
+.quote-container p {
+  color: #666;
+}
+
+.quote-item {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 25px;
+  background: #fff;
+  border: 1px solid #e4e0d7;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 22px 0;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+}
+
+.quote-item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.quote-item-info h3 {
+  color: #191919 !important;
+  font-size: 24px;
+  margin: 8px 0 15px;
+}
+
+.quote-item-info span {
+  color: #a47b35;
+}
+
+.quote-item-info div {
+  color: #555;
+}
+
+.quote-item-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #f3f1ec;
+  border: 1px solid #ddd6ca;
+  padding: 7px 12px;
+  border-radius: 6px;
+}
+
+.quantity-control button {
+  background: transparent;
+  border: none;
+  color: #191919;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.quantity-control span {
+  color: #191919;
+  font-weight: 600;
+}
+
+.quote-item-bottom button {
+  cursor: pointer;
+}
+
+.quote-item-bottom > button {
+  color: #b23b32;
+  background: transparent;
+  border: none;
+}
+
+.quote-page button {
+  transition: 0.2s ease;
+}
+
+.quote-page button:hover {
+  opacity: 0.8;
+}
+
+/* Empty cart */
+.quote-container .empty-cart {
+  background: #fff;
+  padding: 50px 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* Quote summary */
+.quote-summary {
+  background: #191919;
+  color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  margin-top: 30px;
+}
+
+.quote-summary h2,
+.quote-summary h3,
+.quote-summary p {
+  color: #fff !important;
+}
+
+.quote-summary button {
+  background: #b58a45;
+  color: #fff;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 650px) {
+  .quote-container {
+    padding: 35px 16px;
+  }
+
+  .quote-item {
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+
+  .quote-item img {
+    height: 210px;
+  }
+
+  .quote-item-info h3 {
+    font-size: 20px;
+  }
+
+  .quote-item-bottom {
+    align-items: flex-start;
+  }
+
+  .quote-summary {
+    padding: 22px;
+  }
+}
